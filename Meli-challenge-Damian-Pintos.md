@@ -26,6 +26,7 @@ Cada vez que una vista quiere instancias a otra llamar al coordinador para hacer
 # Dependencias
 
 El proyecto usa SDWebImage para la carga asincrónica de imágenes
+https://github.com/SDWebImage/SDWebImage
 
 # Manejador de dependencias
 
