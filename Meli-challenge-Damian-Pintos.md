@@ -14,12 +14,15 @@ Esta es la clase que adopta el protocolo coordinator
 
 <img width="617" alt="MainCoordnator" src="https://user-images.githubusercontent.com/11823347/94459670-112bd080-018e-11eb-90b6-6fa3852fbede.png">
 
+
 Se agrega una variable coordinator  de tipo MainCoordinator a nivel de la clase SceneDelegate, allí se inicializa y se setes el rootViewController
 Todos los Viewcontroller de las app tendrán una referencia a dicho coordinador
 
 <img width="634" alt="Scene delegate cooridnator start" src="https://user-images.githubusercontent.com/11823347/94459872-50f2b800-018e-11eb-8499-bbc39eaaabd3.png">
 
+
 Cada vez que una vista quiere instancias a otra llamar al coordinador para hacerlo.
+
 
 <img width="600" alt="Coordinator ShowProduct" src="https://user-images.githubusercontent.com/11823347/94459927-649e1e80-018e-11eb-94af-db0fcdb9be91.png">
 
