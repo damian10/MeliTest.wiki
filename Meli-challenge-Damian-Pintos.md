@@ -1,6 +1,6 @@
 # Arquitectura
 
-Decidi implementar la solución usando MVC sumándole un Coordinator para aprovechar las ventajas del mismo, quitando de los viewControllers la creacion, seteo y presentacion de otros viewControllers
+Decidi implementar la solución usando MVC sumándole un Coordinator para aprovechar las ventajas del mismo, quitando de los viewControllers la creacion, seteo y presentacion de otros viewControllers, dejando esa responsabilidad al Coordinator.
 
 # Coordinator
 
