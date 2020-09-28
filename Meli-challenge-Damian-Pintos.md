@@ -8,22 +8,20 @@ Es el encargado del manejo de los flujos de navegación por toda la app, para es
 
 <img width="623" alt="CoordinatorProtocolo" src="https://user-images.githubusercontent.com/11823347/94459533-dd50ab00-018d-11eb-9d30-06644c6d79e5.png">
 
-![](/Users/damian.pintos/Downloads/teas/CoordinatorProtocolo.png)
-
 # MainCoordinator
 
 Esta es la clase que adopta el protocolo coordinator
 
-<<Imagen coordinator>>
+<img width="617" alt="MainCoordnator" src="https://user-images.githubusercontent.com/11823347/94459670-112bd080-018e-11eb-90b6-6fa3852fbede.png">
 
 Se agrega una variable coordinator  de tipo MainCoordinator a nivel de la clase SceneDelegate, allí se inicializa y se setes el rootViewController
 Todos los Viewcontroller de las app tendrán una referencia a dicho coordinador
 
-<< Image SceneDelegate >>
+<img width="634" alt="Scene delegate cooridnator start" src="https://user-images.githubusercontent.com/11823347/94459872-50f2b800-018e-11eb-8499-bbc39eaaabd3.png">
 
 Cada vez que una vista quiere instancias a otra llamar al coordinador para hacerlo.
 
-<< Image llamada search >>
+<img width="600" alt="Coordinator ShowProduct" src="https://user-images.githubusercontent.com/11823347/94459927-649e1e80-018e-11eb-94af-db0fcdb9be91.png">
 
 # Dependencias
 
@@ -46,7 +44,7 @@ Cumple la función de interactuar con la API de MercadoLibre
 
 Contiene un método request el cual recibe un objeto de la enum Router que contiene toda la info de la info de la Request a construir
 
-<< Imagen router >>
+<img width="627" alt="Router" src="https://user-images.githubusercontent.com/11823347/94459936-67007880-018e-11eb-9aa3-75e87c5eb405.png">
 
 ## # SearchViewController
 
