@@ -34,12 +34,12 @@ Elegi usar Swift Package Manager para el manejo de dependencias
 
 # Componentes
 
-# Product Manager
+## # Product Manager
 
 Es el encargado de interactuar con la capa de servicios para la busqueda de productos
 Se le pasa una referencia al SearchViewController al momento de crearlo en el coordinator
 
-# APIClient
+## # APIClient
 
 Cumple la función de interactuar con la API de MercadoLibre
 
@@ -47,15 +47,15 @@ Contiene un método request el cual recibe un objeto de la enum Router que conti
 
 << Imagen router >>
 
-# SearchViewController
+## # SearchViewController
 
 Viewcontroller donde se hace la busqueda de productos como se menciono antes tiene un referencia al manager de productos.
 
-# DetailViewController
+## # DetailViewController
 
 Aqui se muestra el detalla de producto
 
-# Testing
+## # Testing
 
 Se creo un pequeño set de test el cual incluye 
 
