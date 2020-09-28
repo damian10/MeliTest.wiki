@@ -7,7 +7,7 @@ Decidi implementar la solución usando MVC sumándole un Coordinator el cual se 
 Es el encargado del manejo de los flujos de navegación por toda la app.
 Para eso se crea el protocolo Coordinator
 
-/Users/damian.pintos/Downloads/teas/CoordinatorProtocolo.png
+![](/Users/damian.pintos/Downloads/teas/CoordinatorProtocolo.png)
 
 # MainCoordinator
 
